@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: ETL-PIPELINE
+Version: 0.0.1
+Author: Amar/Bunny
+Author-email: amareshbharangar@gmail.com
+License-File: LICENSE
+Requires-Dist: flask
+Requires-Dist: python-dotenv
+Requires-Dist: numpy
+Requires-Dist: pandas
+Requires-Dist: pymongo
+Requires-Dist: certifi
+Requires-Dist: requests
+Dynamic: author
+Dynamic: author-email
+Dynamic: license-file
+Dynamic: requires-dist
