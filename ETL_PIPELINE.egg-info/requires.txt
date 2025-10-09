@@ -1,7 +1,0 @@
-flask
-python-dotenv
-numpy
-pandas
-pymongo
-certifi
-requests
