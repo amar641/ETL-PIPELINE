@@ -5,7 +5,7 @@ import json
 from dotenv import load_dotenv
 load_dotenv()
 
-MONGO_DB_URL=os.getenv("MONGO_DB_URL")
+MONGO_DB_URL=os.getenv("MONGODB_URL")
 print(MONGO_DB_URL)
 
 import certifi
@@ -17,7 +17,7 @@ import pymongo
 from networksecurity.exception.exception import NetworkSecurityException
 from networksecurity.logging.logger import logging
 
-class NetworkDataExtract():
+class NetworkDataExtract(): ## ETL pipeline
     def __init__(self):
         try:
             pass
@@ -49,8 +49,8 @@ class NetworkDataExtract():
             raise NetworkSecurityException(e,sys)
         
 if __name__=='__main__':
-    FILE_PATH="Network_Data\phisingData.csv"
-    DATABASE="KRISHAI"
+    FILE_PATH="C:\\Users\\Asus\\OneDrive\\Desktop\\Udemy cousres\\data science, ML\\projects\\ETL-PIPELINE\\Network_Data\\phisingData.csv"
+    DATABASE="amar641"
     Collection="NetworkData"
     networkobj=NetworkDataExtract()
     records=networkobj.csv_to_json_convertor(file_path=FILE_PATH)

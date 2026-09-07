@@ -1,0 +1,12 @@
+python-dotenv
+pandas
+numpy
+pymongo[srv]==4.10.1
+certifi
+scikit-learn
+mlflow
+PyYAML
+dagshub
+fastapi
+uvicorn
+python-multipart

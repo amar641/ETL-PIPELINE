@@ -1,16 +1,13 @@
 python-dotenv
 pandas
 numpy
-pymongo
+pymongo[srv]==4.10.1
 certifi
-pymongo[srv]
 scikit-learn
 mlflow
-pyaml
+PyYAML
 dagshub
 fastapi
 uvicorn
 python-multipart
-
-
-##-e .
+-e .

@@ -1,0 +1,20 @@
+Metadata-Version: 2.4
+Name: NetworkSecurity-ETL_Pipeline
+Version: 0.0.2
+Author: Amar Gar
+Author-email: amareshbharangar@gmail.com
+Requires-Dist: python-dotenv
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: pymongo[srv]==4.10.1
+Requires-Dist: certifi
+Requires-Dist: scikit-learn
+Requires-Dist: mlflow
+Requires-Dist: PyYAML
+Requires-Dist: dagshub
+Requires-Dist: fastapi
+Requires-Dist: uvicorn
+Requires-Dist: python-multipart
+Dynamic: author
+Dynamic: author-email
+Dynamic: requires-dist
